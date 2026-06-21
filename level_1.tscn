@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dyp254e22y6kk"]
+
+[ext_resource type="PackedScene" uid="uid://c7ax6copxsg7u" path="res://LiittleBird.tscn" id="1_3hls8"]
+[ext_resource type="Script" uid="uid://gy4d3706afde" path="res://liittle_bird.gd" id="2_hbghi"]
+
+[node name="level1" type="Node2D" unique_id=647993033]
+
+[node name="CharacterBody2D" parent="." unique_id=1046516609 instance=ExtResource("1_3hls8")]
+position = Vector2(359, 57)
+script = ExtResource("2_hbghi")

@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://boxf6b2il57el"]
+
+[ext_resource type="Script" uid="uid://dudpm3a45s0te" path="res://menu.gd" id="1_lti8b"]
+[ext_resource type="PackedScene" uid="uid://deoptb583k4u4" path="res://SkyBackground.tscn" id="2_ouk20"]
+
+[node name="Menu" type="Node2D" unique_id=1302503409]
+script = ExtResource("1_lti8b")
+
+[node name="Play" type="Button" parent="." unique_id=626581762]
+offset_left = 376.0
+offset_top = 289.0
+offset_right = 747.0
+offset_bottom = 371.0
+theme_override_font_sizes/font_size = 50
+text = "Play"
+
+[node name="Quite" type="Button" parent="." unique_id=733574658]
+offset_left = 376.0
+offset_top = 403.0
+offset_right = 747.0
+offset_bottom = 485.0
+theme_override_font_sizes/font_size = 50
+text = "Quite"
+
+[node name="ParallaxBackground" parent="." unique_id=847205084 instance=ExtResource("2_ouk20")]
+
+[connection signal="pressed" from="Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Quite" to="." method="_on_quite_pressed"]
